@@ -9,20 +9,15 @@
 #SBATCH --mail-type=END,FAIL
 #SBATCH --mail-user=fk2496@nyu.edu
 #SBATCH --array=0-2
-
 set -euo pipefail
-
 PROJECT=/scratch/fk2496/myproject
 REPO=$PROJECT/dcase2026-task1
 SEEDS=(865021 327521 22282)
 SEED=${SEEDS[$SLURM_ARRAY_TASK_ID]}
-
 cd "$REPO"
-
 ../sing << INNER
 set -euo pipefail
 export PYTHONPATH="$REPO"
-
 python -m dcase2026_task1.experiments.training \
   --wandb-project=dcase2026-task1 \
   --wandb-mode=disabled \
@@ -39,6 +34,5 @@ python -m dcase2026_task1.experiments.training \
   --lr-decay-start-epoch=1 \
   --min-learning-rate=0.0 \
   --max-epochs=12 \
-  --seed=$SEED \
-  --save-checkpoints
+  --seed=$SEED
 INNER

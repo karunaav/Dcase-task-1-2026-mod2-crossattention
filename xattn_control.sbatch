@@ -29,11 +29,10 @@ python -m dcase2026_task1.experiments.training \
   --embedding-model=lclap \
   --batch-size=18 \
   --use-co-attention-fusion \
-  --co-attention-dim=256 \
   --fusion-control-deep-mlp \
   --fusion-control-hidden-dim=712 \
   --fusion-control-layers=2 \
-
+  --co-attention-dim=256 \
   --modality-dropout=0.1 \
   --learning-rate=4e-6 \
   --weight-decay=0.01 \
@@ -41,6 +40,5 @@ python -m dcase2026_task1.experiments.training \
   --lr-decay-start-epoch=1 \
   --min-learning-rate=0.0 \
   --max-epochs=12 \
-  --seed=$SEED \
-  --save-checkpoints
+  --seed=$SEED
 INNER
