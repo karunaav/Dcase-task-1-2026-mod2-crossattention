@@ -1,7 +1,7 @@
 #!/bin/bash
 #SBATCH -c 12
 #SBATCH --mem 48GB
-#SBATCH --time 4:00:00
+#SBATCH --time 6:00:00
 #SBATCH --gres gpu:1
 #SBATCH --job-name=xattn
 #SBATCH --output logs/xattn.%A_%a.out
@@ -33,6 +33,6 @@ python -m dcase2026_task1.experiments.training \
   --warmup-epochs=1 \
   --lr-decay-start-epoch=1 \
   --min-learning-rate=0.0 \
-  --max-epochs=12 \
+  --max-epochs=30 \
   --seed=$SEED
 INNER

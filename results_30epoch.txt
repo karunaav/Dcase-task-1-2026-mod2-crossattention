@@ -1,0 +1,26 @@
+=== basenp ===
+  basenp.26583909_0.out        0.760
+  basenp.26583909_1.out        0.757
+  basenp.26583909_2.out        0.755
+=== xattn ===
+  xattn.26583916_0.out         0.7552467584609985
+  xattn.26583916_1.out         0.7536454796791077
+  xattn.26583916_2.out         0.758069634437561
+=== basenphi ===
+  basenphi.26584056_0.out      0.7541907429695129
+=== xattnhi ===
+  xattnhi.26584064_0.out       0.761
+=== xahi3 ===
+  xahi3.26585505_0.out         0.761
+  xahi3.26585505_1.out         0.763
+  xahi3.26585505_2.out         0.764
+=== bnphi3 ===
+  bnphi3.26585506_0.out        0.7541907429695129
+  bnphi3.26585506_1.out        0.7558280825614929
+  bnphi3.26585506_2.out        0.754
+=== xa512 ===
+  xa512.26585507_0.out         0.7686346769332886
+=== xa1e5 ===
+  xa1e5.26585508_0.out         0.763
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
