@@ -192,3 +192,4 @@ values. `test_every_parameter_receives_gradient` guards against the regression.
 mv src/dcase2026_task1/experiments/training.py.mod2.bak \
    src/dcase2026_task1/experiments/training.py
 ```
+<img width="1266" height="1067" alt="image" src="https://github.com/user-attachments/assets/12f9e342-dd1a-4563-8235-d540c935c8d5" />
